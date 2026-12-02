@@ -20,7 +20,7 @@ fi
 
 # Upstream pipelines trigger develop pipelines (source "pipeline") after changing
 # Qore; their image fingerprint decides whether this tree's result still applies.
-case "${CI_PIPELINE_SOURCE:-}" in
+case "${MODULE_PARENT_SOURCE:-${CI_PIPELINE_SOURCE:-}}" in
     push|pipeline) ;;
     *) return 0 ;;
 esac
