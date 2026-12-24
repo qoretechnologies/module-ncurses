@@ -585,3 +585,20 @@ five documentation checks and the runnable guide examples pass. The development
 server test initially collided with the existing Storybook process on its documented
 ports; after that process was stopped, the isolated rerun passed. Storybook was
 restored on `0.0.0.0:6006` for review at `http://supah:6006/`. No C++ changed.
+
+## Whole numbers in the chart and progress texts — 2026-12-24
+
+Qore 3.0 no longer appends a decimal point and a zero to a whole number that is
+formatted with `%g` ([#9482](https://github.com/qoretechnologies/qore/issues/9482)).
+The summary of a text chart and the counter of a progress widget use this format:
+`min 1.0 ms; max 8.0 ms` is now `min 1 ms; max 8 ms`, and `25% (1.0 / 4.0)` is now
+`25% (1 / 4)`.
+
+The complete 1,388-checkpoint capture of the CI job changes 62 images, all of them of
+the `text-chart` and `progress` stories. The cell contents of all 62 were compared with
+the accepted ones: only these numbers differ, and the line breaks that follow from the
+shorter text. Cursor, colors, geometry, focus and scrolling are unchanged; the other
+1,326 captures are identical. Four images (chart with Unicode title and progress after a
+mouse action, old and new) were inspected by eye. The images were deliberately accepted
+by the agent from the captured artifacts; the widgets were not operated by hand for this
+change, and this is not a participant study.

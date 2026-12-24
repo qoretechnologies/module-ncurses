@@ -6218,8 +6218,8 @@
       "story": "text-chart.default",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "90e571c6b1bde94eba55ef67da17c30db3123d72c6560df28c2f5fa570bd9d25",
-        "png": "ab34354a3db759d115ae15687c453fef16a4d316e35b9b24e2776f5fc5304a9f"
+        "json.gz": "b5615d26a99c9cc9c1c756a26924bcd2929e7d2d980a9f4cd7e1454cda6a75bf",
+        "png": "e73e81eb2b23832e17060cce8de551ea1d44a5f764f1ab08f0f382855f998369"
       }
     },
     {
@@ -6227,8 +6227,8 @@
       "story": "text-chart.default",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "f193134b54b5cff707bc43ac884ef53d0b2a685a1e967406533c078757022bbd",
-        "png": "ab34354a3db759d115ae15687c453fef16a4d316e35b9b24e2776f5fc5304a9f"
+        "json.gz": "1489567a7dec45d527b5f60b3da7c74c6c445f18a9ac874744e1e5a4e6fd3539",
+        "png": "e73e81eb2b23832e17060cce8de551ea1d44a5f764f1ab08f0f382855f998369"
       }
     },
     {
@@ -6236,8 +6236,8 @@
       "story": "text-chart.default",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "e45a621b8a4be49922f0a5e487d5bf96de453441c78ab29f2e66217590088983",
-        "png": "d7788312f7e9d57c5581b40016136df17bb1eaa95bca5b4f212a25bb89a3c958"
+        "json.gz": "e9e11b8aec549764e295927e5c944ed03a76b2af49f6243b27f3d241e11f0488",
+        "png": "cbe92bc957ce952d1826178a354698dc3ea395417f56ff926972ffc43da0404a"
       }
     },
     {
@@ -6245,8 +6245,8 @@
       "story": "text-chart.default",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "b872a65ab5bd58870ac51ee42dce70168def3aaac072f27fec872030f073e269",
-        "png": "474a868546a573367535420df8063f7622a1fcd189f78f376634b4fc7d05297c"
+        "json.gz": "72ee590f7d3c07a8a8c01c089c5c6669acb48db276df7c2768d3d83a086183a0",
+        "png": "e63302da1e60ce6351f19db573da2173b6a4c298e0959818e70b81377cec17f8"
       }
     },
     {
@@ -6254,8 +6254,8 @@
       "story": "text-chart.default",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "7f69f7e5216f0a6b16d917445b59d429bf9087c571712a50ed81eaf0e401f521",
-        "png": "432da7e064fca29a119f9638bfbfbe45bf293b3e3aceaf28b1a2cba6e1d4b2f4"
+        "json.gz": "27a175d98f368bf31017beaf6a04349df0c89b4a8279a730b3c971b6423fc760",
+        "png": "1542e0d64d2a09ed553a98f287176510c457331c46d77a53bb26e007dcfe9976"
       }
     },
     {
@@ -6263,8 +6263,8 @@
       "story": "text-chart.default",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "aff98a62442020e9105df7696911eccb36537b61d2d13ab4297bedd9658f9662",
-        "png": "d110ffae80991bf27d217ad3c0237b3611f0a5e7dec7e58a5a45587c4a2d6177"
+        "json.gz": "d7b900e47b9a5d32b89d39f9c8221d4c95063d83cfdb2f4c4214c629df9e8e3d",
+        "png": "b50fadebed0800daa370ec8cf981a820e228c6dda7244fc15c6dd7e4e967439a"
       }
     },
     {
@@ -6272,8 +6272,8 @@
       "story": "text-chart.default",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "7f9e8a5514b4905a1f1ba01a9fc1a7f398b733675ef9480af216586b90d1fa88",
-        "png": "d110ffae80991bf27d217ad3c0237b3611f0a5e7dec7e58a5a45587c4a2d6177"
+        "json.gz": "0bdc274f51ff02ec38ccb2a34aeb52a34538510f6cce1fe3c8f31eb6bf8c2bfa",
+        "png": "b50fadebed0800daa370ec8cf981a820e228c6dda7244fc15c6dd7e4e967439a"
       }
     },
     {
@@ -6281,8 +6281,8 @@
       "story": "text-chart.default",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "219f8501864955f33ee625d7187d3566f265756c37428bbfa61ff12371e3bc0f",
-        "png": "0017842be48f6ac187465c334612f2fe229686d3f6db1aec5c3d6224c7b6a0da"
+        "json.gz": "9a5165b062a9e152c46ad317dbea8465cbb22dfac1f2d53d85a51e6d749d2d24",
+        "png": "49be4fa926098b7ade0deec8fd14245f51fd4eb07e753b0edd947e47ac919a20"
       }
     },
     {
@@ -6290,8 +6290,8 @@
       "story": "text-chart.default",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "0a45e4773d6d2181ad2ceece7e400db92a22028bd78cb3bee29e688186a366d3",
-        "png": "f31d6dc11cd1043570faad212978de5cecff6952947c99803710ef7e0bbdb14e"
+        "json.gz": "7aabb8a898c4e2e9b8484299bc6278175e41a6af520f93877ddf6db800ed1b32",
+        "png": "9b9a108cf14314cf6d42cf73db763040db7abb5af7052b3c7822c42c041d98d7"
       }
     },
     {
@@ -6299,8 +6299,8 @@
       "story": "text-chart.default",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "64822da60491ec0550f82f2ea48a7a1df92bc13dfd89dff604614dddd208919c",
-        "png": "225e17429e815090db690c708ba7639b10b2deea6a9cc12f38297a178683cf36"
+        "json.gz": "6253ee41be55a6f03080dcd5c7786e9f4c53837b1d0f599aa17bdca4e5635982",
+        "png": "35e11761345ac98938df125dfad9982a6fb2ca013d8117181d3033c8f791aad1"
       }
     },
     {
@@ -6344,8 +6344,8 @@
       "story": "text-chart.focused",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "4ce19ffff2999afa40b8dc5221976ed811f65afd06b046a7e8d27e5c5329d0ec",
-        "png": "ab34354a3db759d115ae15687c453fef16a4d316e35b9b24e2776f5fc5304a9f"
+        "json.gz": "c2fa205953e118773ec5268e9de7ece14c2742c5b5726fa1773d19a6ead23b2a",
+        "png": "e73e81eb2b23832e17060cce8de551ea1d44a5f764f1ab08f0f382855f998369"
       }
     },
     {
@@ -6353,8 +6353,8 @@
       "story": "text-chart.focused",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "6ecb707eec53242d4f379554f5ad9c231c28e31bd5adcb673672766ddc938bf5",
-        "png": "ab34354a3db759d115ae15687c453fef16a4d316e35b9b24e2776f5fc5304a9f"
+        "json.gz": "29c8accb5640cd5b55761aa964a8044408fe0823ed455ffb415d75082c6a55ff",
+        "png": "e73e81eb2b23832e17060cce8de551ea1d44a5f764f1ab08f0f382855f998369"
       }
     },
     {
@@ -6362,8 +6362,8 @@
       "story": "text-chart.focused",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "817aa516bc9d49ad472a70f85d4869942f7dab65f61dd370d0d851bed5d2cf59",
-        "png": "d110ffae80991bf27d217ad3c0237b3611f0a5e7dec7e58a5a45587c4a2d6177"
+        "json.gz": "7401ff4fb845167e8cb88396e2394355f173faeea059094f3003d00cef0020f6",
+        "png": "b50fadebed0800daa370ec8cf981a820e228c6dda7244fc15c6dd7e4e967439a"
       }
     },
     {
@@ -6371,8 +6371,8 @@
       "story": "text-chart.focused",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "38eff1ae097f74ab2db435acaa07fbb7db42a716599c7f973c1550bf51dbf2b3",
-        "png": "d110ffae80991bf27d217ad3c0237b3611f0a5e7dec7e58a5a45587c4a2d6177"
+        "json.gz": "16955fda920236b13f52210ba138522ff36849d80dc7c4cd9d2e5dfaa4844ffc",
+        "png": "b50fadebed0800daa370ec8cf981a820e228c6dda7244fc15c6dd7e4e967439a"
       }
     },
     {
@@ -6380,8 +6380,8 @@
       "story": "text-chart.disabled",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "70b8b503bf3ec4866932202a0093ec1a5a526f707bcc27abb628d24008a47c03",
-        "png": "c0d0e12e9eb9dec728ecf16cac73c553f3850598579b7144fd064c45a6722ecb"
+        "json.gz": "624907d431550499d2ae35c95e654d8904dacf631ab173feb4afc654f392d2d3",
+        "png": "d40d9790beb16e589f9ad9d7fb4bca121ce09054e04e487ac5c182708ab1f87d"
       }
     },
     {
@@ -6389,8 +6389,8 @@
       "story": "text-chart.disabled",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "1ce68ec832aafe428439c5041540c9f5c73b21bf680ced22b5fe45f0db954639",
-        "png": "c0d0e12e9eb9dec728ecf16cac73c553f3850598579b7144fd064c45a6722ecb"
+        "json.gz": "2f40fd72f0fbca97546cf9804bc8c2c61766201719e0389bca9ee8cb56e23fdb",
+        "png": "d40d9790beb16e589f9ad9d7fb4bca121ce09054e04e487ac5c182708ab1f87d"
       }
     },
     {
@@ -6398,8 +6398,8 @@
       "story": "text-chart.disabled",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "1b868539795fdd0e298a08b62b14fe31b24e18eb33bb143783110369fe314761",
-        "png": "c0d0e12e9eb9dec728ecf16cac73c553f3850598579b7144fd064c45a6722ecb"
+        "json.gz": "896851ff0825e18dd48250b7970486314d1aa46fd844a8c974f4f2131190ecec",
+        "png": "d40d9790beb16e589f9ad9d7fb4bca121ce09054e04e487ac5c182708ab1f87d"
       }
     },
     {
@@ -6407,8 +6407,8 @@
       "story": "text-chart.disabled",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "46c465fee1fde0bcffbb2e62ae4f49806f2ce825d811f531a07351bcaa791f7a",
-        "png": "c0d0e12e9eb9dec728ecf16cac73c553f3850598579b7144fd064c45a6722ecb"
+        "json.gz": "24e719945900d6b2f55a061c126ebd9acf1a80fa211f9c991f72ff0c52161cab",
+        "png": "d40d9790beb16e589f9ad9d7fb4bca121ce09054e04e487ac5c182708ab1f87d"
       }
     },
     {
@@ -6416,8 +6416,8 @@
       "story": "text-chart.unicode",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "051be4ff6d3a70e506efa1b1f52bda9c9b00c185288acf11466cc1a0675c9da2",
-        "png": "f073e6422b83fe9bc22dda2275fd1e605320f3ce60c80162419a4c05248837da"
+        "json.gz": "545061f2c9291af5b83e954cbf6383f7cd896f97feb73f06153ff2cf46499282",
+        "png": "d6e6470133defc010d9e42c123dd3fc9412acd866ac71a2f6af6dd4373b53c79"
       }
     },
     {
@@ -6425,8 +6425,8 @@
       "story": "text-chart.unicode",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "7027953e5aecbab6cae623d4ae5f5c5594608c45713a37f763318dc2a790fa3f",
-        "png": "f073e6422b83fe9bc22dda2275fd1e605320f3ce60c80162419a4c05248837da"
+        "json.gz": "0c556966b7570d895ea9a0ca94ce5f144b34d5b16d6562f632f01d03c667c2c9",
+        "png": "d6e6470133defc010d9e42c123dd3fc9412acd866ac71a2f6af6dd4373b53c79"
       }
     },
     {
@@ -6434,8 +6434,8 @@
       "story": "text-chart.unicode",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "842dc8a3a191bd9f1860f72b75fbbbe69d995fc0a24eaa9cfac8b42a018db38c",
-        "png": "ab73738e49a39667793a84a36d102fabf0e90fed752fac132590e05bd7fe374b"
+        "json.gz": "6b03b6b709e0562ba99cc6cc82ea3a84ab803bf22c8966185bb1a1f81980a5b7",
+        "png": "2c5659932e21ec66bd40522b5b905f3e8cfaf6119b5c3689a7ef0ea85be86a6d"
       }
     },
     {
@@ -6443,8 +6443,8 @@
       "story": "text-chart.unicode",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "a47a247afeeda44f5abcf607469830bb7acf7ed9e398509d0ac3d1b840fff2c5",
-        "png": "ab73738e49a39667793a84a36d102fabf0e90fed752fac132590e05bd7fe374b"
+        "json.gz": "165f3be7a069718c649da77d8d2e610b3252bbc3d35f774dedff4efb96d6a4c7",
+        "png": "2c5659932e21ec66bd40522b5b905f3e8cfaf6119b5c3689a7ef0ea85be86a6d"
       }
     },
     {
@@ -6452,8 +6452,8 @@
       "story": "text-chart.constrained",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "17c460214f51a18bad76e3e8dbe262e8d2a2520321157901271cea8fe50fdd1f",
-        "png": "f25ed5b3ed00b35764d0c3c844fe8217fb6f2b66d83b8cc147190dff743cf43d"
+        "json.gz": "f1d60734d35c2bf86f8814edad7eabd163e8bad5daee0d88bdeb3eab5f94f974",
+        "png": "8793907264cd3ab3e5d4575d2951926dc7a54345adfe2c2a577d89152338259b"
       }
     },
     {
@@ -6461,8 +6461,8 @@
       "story": "text-chart.constrained",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "5a3b6e93cf0a4e645bcd46399479cd232990c78cd4a6574a6099de8338b9b9b0",
-        "png": "f25ed5b3ed00b35764d0c3c844fe8217fb6f2b66d83b8cc147190dff743cf43d"
+        "json.gz": "e7313d9b202e7e7f65c2e466f3c395bb961ac2fab32f4216766bbc794b333949",
+        "png": "8793907264cd3ab3e5d4575d2951926dc7a54345adfe2c2a577d89152338259b"
       }
     },
     {
@@ -6470,8 +6470,8 @@
       "story": "text-chart.constrained",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "18e3ca277ef777f3e078a0a9afe022c0d1c135f9bba0f6b8b6524e329330e9d0",
-        "png": "d7788312f7e9d57c5581b40016136df17bb1eaa95bca5b4f212a25bb89a3c958"
+        "json.gz": "3a6cc1d287451b03162a647143f4c79dfce645bc7034131ea288c3d50b0be1f1",
+        "png": "cbe92bc957ce952d1826178a354698dc3ea395417f56ff926972ffc43da0404a"
       }
     },
     {
@@ -6479,8 +6479,8 @@
       "story": "text-chart.constrained",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "c5f423c25dbf6dc3e3cd174538d112af7bcc1a41ba9c027c2d2301b88cb24d90",
-        "png": "f25ed5b3ed00b35764d0c3c844fe8217fb6f2b66d83b8cc147190dff743cf43d"
+        "json.gz": "182a18d004def4a361e2c41821320735cbad040e56dbbded40382a6b34a98e80",
+        "png": "8793907264cd3ab3e5d4575d2951926dc7a54345adfe2c2a577d89152338259b"
       }
     },
     {
@@ -6488,8 +6488,8 @@
       "story": "text-chart.constrained",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "47c101f5c08d63d9ad3a3299be7d80194f64658eac6218c0a2bf579d89fb9942",
-        "png": "ab34354a3db759d115ae15687c453fef16a4d316e35b9b24e2776f5fc5304a9f"
+        "json.gz": "65f80b4ad09ea6993589f2fe5ce001eea678f5703a74be746a76d48c4fdf3436",
+        "png": "e73e81eb2b23832e17060cce8de551ea1d44a5f764f1ab08f0f382855f998369"
       }
     },
     {
@@ -6497,8 +6497,8 @@
       "story": "text-chart.constrained",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "ea14a15267beff108e66ee70293b685617ada37638c2b6b5aba2efb30a0b8db4",
-        "png": "e069aea5961955e091e72635db7bb515b405dfec673fcf75e12ee8022e5e224e"
+        "json.gz": "ecbaaf1fbb1c25de76df4b226062b3ad9bf3bf7ccdbce1e343f93fdf16e6c7ee",
+        "png": "d5dd7c336bf6214792b2a83418f6af3b1ce9911aa48c98bbb472e7bc7e5ced2c"
       }
     },
     {
@@ -6506,8 +6506,8 @@
       "story": "text-chart.constrained",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "7a74b22ed43d310ed09ebee67d591a123d6300ac7dd069f31f865b39f7ff86fc",
-        "png": "e069aea5961955e091e72635db7bb515b405dfec673fcf75e12ee8022e5e224e"
+        "json.gz": "cf9a08f00dae4c6760e52357f6241a901ac05483b33c88acd86cd4782bc4e8a7",
+        "png": "d5dd7c336bf6214792b2a83418f6af3b1ce9911aa48c98bbb472e7bc7e5ced2c"
       }
     },
     {
@@ -6515,8 +6515,8 @@
       "story": "text-chart.constrained",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "2f7a631412959541cda6e4a1edbf9a2ce2a581de6320530dc36350c8f3557141",
-        "png": "0017842be48f6ac187465c334612f2fe229686d3f6db1aec5c3d6224c7b6a0da"
+        "json.gz": "de0c4d57d2c80e93d6f1a1404683d477fe053661dbc0633403c5364cec85d70c",
+        "png": "49be4fa926098b7ade0deec8fd14245f51fd4eb07e753b0edd947e47ac919a20"
       }
     },
     {
@@ -6524,8 +6524,8 @@
       "story": "text-chart.constrained",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "72d369d50dbca193896492e53c73c7b068b7fe563a8696960627bb6e337ab7f7",
-        "png": "e069aea5961955e091e72635db7bb515b405dfec673fcf75e12ee8022e5e224e"
+        "json.gz": "486ca5aa7652bd90991a4b74763fdf03fb910ce10d953c1b15d781cd74c76391",
+        "png": "d5dd7c336bf6214792b2a83418f6af3b1ce9911aa48c98bbb472e7bc7e5ced2c"
       }
     },
     {
@@ -6533,8 +6533,8 @@
       "story": "text-chart.constrained",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "5804a96a63020b286713591d3dbaf2d5f6ee1478522abc30cad5a4c034cea65f",
-        "png": "d110ffae80991bf27d217ad3c0237b3611f0a5e7dec7e58a5a45587c4a2d6177"
+        "json.gz": "02dd95a03e2817362d09afb6de7554007015f41551bfdf6c5f0a50859780ed74",
+        "png": "b50fadebed0800daa370ec8cf981a820e228c6dda7244fc15c6dd7e4e967439a"
       }
     },
     {
@@ -8360,8 +8360,8 @@
       "story": "progress.default",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "746a0b6dca3f4d2a9c286e2a548cfe1b50fe0b6b2cded86b14877dc9903b4076",
-        "png": "08618cb8addd08af760d1d336baf0c4da717ffd7fcf5cdf6be3b5273a6b023d5"
+        "json.gz": "40a50b9551444e0ec1e4208cb2ea79900d472951929b0be0d1d77ebfdf9fdcc3",
+        "png": "9fb3c27ebbcf5bf238c3fe4ab215fd3531dcc519c09a528f5bbd959ad794bba1"
       }
     },
     {
@@ -8414,8 +8414,8 @@
       "story": "progress.default",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "b0a8b46f138998c46bd6b1a1d139042bd5e72882223e8273662703f7b2144289",
-        "png": "609379f1e107c4abe5c46a09748aeb0f3f800a9eccb072103139288e2a64254b"
+        "json.gz": "7ce0df59118aee1a244617d0765191bc5ba9b2ad1d154c136a9934aa34e4d9c8",
+        "png": "5576ba0fb632ad22714aba028627183cd6773751800efa54563d89dbcca269d6"
       }
     },
     {
@@ -8666,8 +8666,8 @@
       "story": "progress.constrained",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "c7203f3caf5a68738ee9444d4d87c4ffdd8345592b5fa1b32ef845a2f6aef30f",
-        "png": "197c4d75a372e2046f133600f719fa96ca08e1c2079c704123a4afd0fd6db716"
+        "json.gz": "4de6550599b916c7bc7f41abb825563b0b068ba90a63543ae58b0a3cb42c29ed",
+        "png": "46a064651bc71b038f56986f22efd1590395168f2718e4c89b643fdbb10f3556"
       }
     },
     {
@@ -8675,8 +8675,8 @@
       "story": "progress.constrained",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "9bda0ea293f8f2b3eda98227a33e5d519006f14ed47fa8c77a123323a71e2ef7",
-        "png": "08618cb8addd08af760d1d336baf0c4da717ffd7fcf5cdf6be3b5273a6b023d5"
+        "json.gz": "7a0c59d3ed22979c1abb36f89338426ef599d1f81b0c5e77fc8d097b1aee88c6",
+        "png": "9fb3c27ebbcf5bf238c3fe4ab215fd3531dcc519c09a528f5bbd959ad794bba1"
       }
     },
     {
@@ -8720,8 +8720,8 @@
       "story": "progress.constrained",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "98369fbfe4b0fa90d2652c2a159089b1425e31959a40a7bdc4778d09a6fff353",
-        "png": "be7a5675d81804725375c752852fa7594ca54e625dc878f41d9a727d06115c19"
+        "json.gz": "84a5798dfd1051ef04c40d8b64fac307f471cdfc714f1930145d910fbf40f86a",
+        "png": "1822ddf8b4f97d2afbe7d6d17a16cabd46375dda6b742013f8d35e0f828a83d8"
       }
     },
     {
@@ -8729,8 +8729,8 @@
       "story": "progress.constrained",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "d24d638ae96f0a0d1942042eddbc0e172b24042d32baf7d31e2bc90633aad6c8",
-        "png": "609379f1e107c4abe5c46a09748aeb0f3f800a9eccb072103139288e2a64254b"
+        "json.gz": "5f75817e081266d6fb1511b6e71f89fd0b279c501bd645ea89f18acb14803e45",
+        "png": "5576ba0fb632ad22714aba028627183cd6773751800efa54563d89dbcca269d6"
       }
     },
     {
@@ -10466,8 +10466,8 @@
       "story": "text-chart.ascii",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "1398eae71b3a9b7074760655660e5029fddd98e228d7f42c3e16937e1a1eb1a4",
-        "png": "826d2f6bce461330256ff5e75e673560f60c63895b06e9f524a83b972a543c5a"
+        "json.gz": "c35b68181c31796108d23fdd6022eb848c968ad282ac2f7bc36d167935aaa454",
+        "png": "e762bdeb84e207a119e7f533ef015e4266b61f24db75b3a8e9adea70e71546a5"
       }
     },
     {
@@ -10475,8 +10475,8 @@
       "story": "text-chart.ascii",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "4ee908f784c5cce95a93d2290fb5dd8bbf19cb417f1d9261c42886e30baa56e6",
-        "png": "826d2f6bce461330256ff5e75e673560f60c63895b06e9f524a83b972a543c5a"
+        "json.gz": "0bee6049ef8bde1683577ad80c4b5f89b3389ee97c8da378eb1807f3b702926d",
+        "png": "e762bdeb84e207a119e7f533ef015e4266b61f24db75b3a8e9adea70e71546a5"
       }
     },
     {
@@ -10484,8 +10484,8 @@
       "story": "text-chart.ascii",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "60b8586fc5434d059a3b8b0d035dc51da2bc32c3bfb6e3e4288a073b61490a3f",
-        "png": "2e25329dce4c575f8b90b89f222c8ec551f7dc2b952c7a55fe110258e9d79815"
+        "json.gz": "45609ae12ce082170b36cca748e49460588e717b96aababd081c73a45f53137c",
+        "png": "af73a1caf7f67e5d36505dd19263a030cf9c8ff08c91686cea77b5a6312aed73"
       }
     },
     {
@@ -10493,8 +10493,8 @@
       "story": "text-chart.ascii",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "4fc50864e78899a78ff6e0ae0b5a4f989b1b029a5af5f8eb67000b08f09ea39a",
-        "png": "2e25329dce4c575f8b90b89f222c8ec551f7dc2b952c7a55fe110258e9d79815"
+        "json.gz": "12d1b468b9eb904cca32b9cdef185b029b74ca1f281be0b217a697d11428928d",
+        "png": "af73a1caf7f67e5d36505dd19263a030cf9c8ff08c91686cea77b5a6312aed73"
       }
     },
     {
@@ -10502,8 +10502,8 @@
       "story": "text-chart.expanded",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "233bd108e0551a58650fc9acf3b2741cb737fa7d13d35ecc7725f16d5dad35ec",
-        "png": "17d3da1f9609b45eea684bcac28dbec7966853fdda0a8245712ff6f7531e61ff"
+        "json.gz": "3e72117b32c9123c21d123185b8b15af271b1db3f4e1ec1929da649e6088fb58",
+        "png": "c4bfdd70294082f71c1370ff0045ac7bf340fbbbcf78e3ad29f79aa37cd42fe6"
       }
     },
     {
@@ -10511,8 +10511,8 @@
       "story": "text-chart.expanded",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "c235b0a5d1dcda76c9a9ccb10090ed2758f6fa4b2d9d5352a844b17395f38051",
-        "png": "17d3da1f9609b45eea684bcac28dbec7966853fdda0a8245712ff6f7531e61ff"
+        "json.gz": "a215fb2a53860b63103877fcb0a79c2e263f3ac7e2698d8c07895877f94b102d",
+        "png": "c4bfdd70294082f71c1370ff0045ac7bf340fbbbcf78e3ad29f79aa37cd42fe6"
       }
     },
     {
@@ -10520,8 +10520,8 @@
       "story": "text-chart.expanded",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "226878050c6049c0c7670b6159ea640b70ac5cba0290f1d607096d1a438ef756",
-        "png": "9bd02236865d84771c6296e75c05e74e162c4496935dcb7ebc1e23ee84c350a9"
+        "json.gz": "54eada7401cef04255131a42ae93e763a9ad863611950b5d45008a230fb5925a",
+        "png": "f474730f402478926cc5b2ff3b65d11254bb9fc1081138b1e149276ca16dd284"
       }
     },
     {
@@ -10529,8 +10529,8 @@
       "story": "text-chart.expanded",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "e60fa62d23db631f2e0c987072da3a3efa163714ca632ed9c344b982775e8f31",
-        "png": "9bd02236865d84771c6296e75c05e74e162c4496935dcb7ebc1e23ee84c350a9"
+        "json.gz": "a8058050680514585f44e26a72a285f8226801bec69b6fd3c8cfff484b689704",
+        "png": "f474730f402478926cc5b2ff3b65d11254bb9fc1081138b1e149276ca16dd284"
       }
     },
     {
@@ -10628,8 +10628,8 @@
       "story": "progress.cancel-stale",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "df160ffa72028360c7220cac70b0479850e136c3bb68921d00238a0c63733661",
-        "png": "08618cb8addd08af760d1d336baf0c4da717ffd7fcf5cdf6be3b5273a6b023d5"
+        "json.gz": "64ce570026e6e266660bcc09b667a8886f0255d3a07fa0667b343674b502ba0d",
+        "png": "9fb3c27ebbcf5bf238c3fe4ab215fd3531dcc519c09a528f5bbd959ad794bba1"
       }
     },
     {
@@ -10637,8 +10637,8 @@
       "story": "progress.cancel-stale",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "b1127993b19a8810d330e34a7a0c3fa01de8438a58761ee4cc1d159ab73179fd",
-        "png": "e994e3aa3e0c2dc83a7ee5fdf18455dcf4fe321e6cda9249c57d8d48e6aac1bd"
+        "json.gz": "c1b495a0d8d8ead353fdf02bdd0cebec95d1ac5c82620e6d05e830887ff17679",
+        "png": "7abba5bca971a98ea21d7e7488f702a95efddae652156002c90a6c54d8266c06"
       }
     },
     {
@@ -10646,8 +10646,8 @@
       "story": "progress.cancel-stale",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "029d2578e1497d8d2d118f010f6348542a53c1ad295a818b3f97824cc120c297",
-        "png": "08618cb8addd08af760d1d336baf0c4da717ffd7fcf5cdf6be3b5273a6b023d5"
+        "json.gz": "02a84719f50245410e13703dbaa76a03ceb41a3cc1c3d28405f86b794a51abf4",
+        "png": "9fb3c27ebbcf5bf238c3fe4ab215fd3531dcc519c09a528f5bbd959ad794bba1"
       }
     },
     {
@@ -10655,8 +10655,8 @@
       "story": "progress.cancel-stale",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "f16638b8ee0f761595545918ac310c597dc0afdaa3520844eb6fb94a7ff1d9a6",
-        "png": "08618cb8addd08af760d1d336baf0c4da717ffd7fcf5cdf6be3b5273a6b023d5"
+        "json.gz": "e4d07d9188831e1b5dee8b264bd2d335dbbf6a9db8e98a6185b2c4519b87228b",
+        "png": "9fb3c27ebbcf5bf238c3fe4ab215fd3531dcc519c09a528f5bbd959ad794bba1"
       }
     },
     {
@@ -10682,8 +10682,8 @@
       "story": "progress.cancel-stale",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "9cf73e47ff4211ca85fbd23cf092892272ad534e994d51453b87daef1770e33d",
-        "png": "609379f1e107c4abe5c46a09748aeb0f3f800a9eccb072103139288e2a64254b"
+        "json.gz": "a504b14871d7061994922829564284d5b2efe2e5cc7dca8106b887736fb7e1fa",
+        "png": "5576ba0fb632ad22714aba028627183cd6773751800efa54563d89dbcca269d6"
       }
     },
     {
@@ -10691,8 +10691,8 @@
       "story": "progress.cancel-stale",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "9962fc1ea36f26b9c16892a556a6809b21208ac92151b3eef91c093821a4d351",
-        "png": "5d68be7e0ce00b97d3ba2b96447fd9c3ac96032e90d74134f8dda8ce8516dd7c"
+        "json.gz": "d9104a7121aad742f30369c7e2b1281c7312229e12096d53d72c092d3b970c29",
+        "png": "6c32ad7f445c00016a5b841d462ba7b914fed164aa723b546bf4b3b66189593e"
       }
     },
     {
@@ -10700,8 +10700,8 @@
       "story": "progress.cancel-stale",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "53fe9eed0d6e46f627c7eb49c8292d9374e69fe3347c7af95bfbba9d41d83710",
-        "png": "609379f1e107c4abe5c46a09748aeb0f3f800a9eccb072103139288e2a64254b"
+        "json.gz": "1c5ac8741248b85539dc1ef55dca9287e2bd1d8da480e8468e9077aaf9d3610e",
+        "png": "5576ba0fb632ad22714aba028627183cd6773751800efa54563d89dbcca269d6"
       }
     },
     {
@@ -10709,8 +10709,8 @@
       "story": "progress.cancel-stale",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "0b4500bac7b05be9643bf54758706242232e97922f05acfa1bf62e9de97a799f",
-        "png": "609379f1e107c4abe5c46a09748aeb0f3f800a9eccb072103139288e2a64254b"
+        "json.gz": "9d5e8abecb895ed9f8ae30c9bb3fa10a8347f767c59a9a01bf91748549db3bd3",
+        "png": "5576ba0fb632ad22714aba028627183cd6773751800efa54563d89dbcca269d6"
       }
     },
     {
@@ -11582,8 +11582,8 @@
       "story": "text-chart.mouse",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "154439afe518b1ef7ae85739793f2600b4dcc3bb8ef4620e8781cd357fe90398",
-        "png": "dfabb4d5d87933717c5f344af85dbab71301578d8c89c9aaa2f543335922650d"
+        "json.gz": "1709cb751057bab9d7ef90636baa36e516dc28b4c2312f417a203107ef5f3291",
+        "png": "03bc204b065b9b24fc047da5168132b499f5aad59d67c1a453cad2b5fe3c2a18"
       }
     },
     {
@@ -11591,8 +11591,8 @@
       "story": "text-chart.mouse",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "121856eaf46be4dba9aa3d929fe31d8d5f041997d0a2656f919de5341ac1a06d",
-        "png": "dfabb4d5d87933717c5f344af85dbab71301578d8c89c9aaa2f543335922650d"
+        "json.gz": "381e7dbf226d0549125d413b42fc502fdd6e003e9b6ee26a0ef8786eb4276cca",
+        "png": "03bc204b065b9b24fc047da5168132b499f5aad59d67c1a453cad2b5fe3c2a18"
       }
     },
     {
@@ -11600,8 +11600,8 @@
       "story": "text-chart.mouse",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "11522a097982f497b87f370f354b5a380450f72578fc82c2bbcdcb01a9691b26",
-        "png": "08ac1165cc5ea19e92d79a58ee247deb828c6e15a30d60f0b333b0067beb3e27"
+        "json.gz": "7dc815da13916e7777ee87b6de8afc4e3ccf41179a0c326d44e3df06c9ed7ad8",
+        "png": "9d0c1a6bccea4eebe0548e06d6394f1d7c692832a97cffeaad0b78d7b3a94340"
       }
     },
     {
@@ -11609,8 +11609,8 @@
       "story": "text-chart.mouse",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "695e068c82c6a9153537d505f1c1563b9b5288d40d776d311707dce74526107a",
-        "png": "f13aa951345ee58b87e91e2f840aa17e6023b70d401580e5c0519564cc466126"
+        "json.gz": "fc0d465e21bcd104608262fd5bafe7b58973c20d05756369fb76d873dfa05d3b",
+        "png": "99cfd20c432fb329bacf1d5f250afb86732908af78f8fdf73c20fde6a9fdda5b"
       }
     },
     {
@@ -11618,8 +11618,8 @@
       "story": "text-chart.mouse",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "04d870f8f913a0d4eca06ddfd5f71289a3be9a711be3178f08c52fc481e4f26f",
-        "png": "f13aa951345ee58b87e91e2f840aa17e6023b70d401580e5c0519564cc466126"
+        "json.gz": "781769b1a87c0e4fcfdd387e5a3c5ebdad99a1a9f6803623362c59f04fdc1c67",
+        "png": "99cfd20c432fb329bacf1d5f250afb86732908af78f8fdf73c20fde6a9fdda5b"
       }
     },
     {
@@ -11627,8 +11627,8 @@
       "story": "text-chart.mouse",
       "widget": "TextChartWidget",
       "hashes": {
-        "json.gz": "0cbe9e2ca52a0e6db9eefa8b562f6ef7835493dda612a389784b3147d2e0a13b",
-        "png": "837de1123970b8ccaf0d7634b2dbb39c8c314f5b2699cf59209263df2b4f61f4"
+        "json.gz": "170b50af021584620aa199ed025cf35a74a88d00096d8d7c2794cb4e336b27e7",
+        "png": "099f8191cb53fd10dac73d3356ec99bb4302eab5c10690dd17cbcd6c314ff8dc"
       }
     },
     {
@@ -11870,8 +11870,8 @@
       "story": "progress.mouse",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "db2a86a39a5dc0b70356697f7465064138d5720a97b7cbd63ec900c1c2505498",
-        "png": "08618cb8addd08af760d1d336baf0c4da717ffd7fcf5cdf6be3b5273a6b023d5"
+        "json.gz": "03f53158c6d2cf45af5a524ae70d0e796e017fe5769a267fe03ffd42ff106bee",
+        "png": "9fb3c27ebbcf5bf238c3fe4ab215fd3531dcc519c09a528f5bbd959ad794bba1"
       }
     },
     {
@@ -11897,8 +11897,8 @@
       "story": "progress.mouse",
       "widget": "ProgressWidget",
       "hashes": {
-        "json.gz": "8537d1d3872e77a3b3aaf0f222bdc3281bf744fd58e03fcec9c0b747b0609467",
-        "png": "609379f1e107c4abe5c46a09748aeb0f3f800a9eccb072103139288e2a64254b"
+        "json.gz": "0968e6ccb97158629d8e5f9e59699b8d01c92e8db351066c860eb129a389a506",
+        "png": "5576ba0fb632ad22714aba028627183cd6773751800efa54563d89dbcca269d6"
       }
     },
     {
@@ -12524,8 +12524,8 @@
     "styles": "0d2f1ecbb579829af7397da72c01e4945b312972390d825739e4bb9554ef6300"
   },
   "acceptance": {
-    "reviewer": "Codex",
-    "evidence": "docs/ux-review-2026-11.md",
-    "evidence_sha256": "5a0ac512009fa56242bdc47425558f7b75cbbccb8d72bdd8ac465e9f74a67172"
+    "reviewer": "Claude",
+    "evidence": "../docs/ux-review-2026-11.md",
+    "evidence_sha256": "02c20611a78dad30b37b64d6a7a5daaed1653a07828d90a76fb2e101cb3c1519"
   }
 }

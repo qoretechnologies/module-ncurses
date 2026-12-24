@@ -20,7 +20,7 @@ class MediaTest inherits Test {
     charts() {
         NcursesUi::TextChart empty(); assertEq("Chart: No data", empty.getSummary()); assertEq("", empty.sparkline(10));
         NcursesUi::TextChart chart((-7.0, -6.0, -5.0, -4.0, -3.0, -2.0, -1.0, 0.0), "Temperature", "C");
-        assertEq(".:-=+*#@", chart.sparkline(8)); assertEq("▁▂▃▄▅▆▇█", chart.sparkline(8, True)); assertEq(".@", chart.sparkline(2)); assertEq("@", chart.sparkline(1)); assertEq("", chart.sparkline(0)); assertEq("Temperature: 8 samples; min -7.0 C; max 0.0 C; last 0.0 C", chart.getSummary());
+        assertEq(".:-=+*#@", chart.sparkline(8)); assertEq("▁▂▃▄▅▆▇█", chart.sparkline(8, True)); assertEq(".@", chart.sparkline(2)); assertEq("@", chart.sparkline(1)); assertEq("", chart.sparkline(0)); assertEq("Temperature: 8 samples; min -7 C; max 0 C; last 0 C", chart.getSummary());
         NcursesUi::TextChart constant((2.0, 2.0, 2.0)); assertEq("===", constant.sparkline(10));
         NcursesUi::TextChart sparse((NOTHING, 1.0, NOTHING, 2.0, NOTHING)); assertEq("?.?@?", sparse.sparkline(5)); assertTrue(sparse.getSummary().find("3 gaps") >= 0); assertTrue(sparse.getSummary().find("last 2") >= 0);
         NcursesUi::TextChart gaps((NOTHING, NOTHING)); assertEq("??", gaps.sparkline(10)); assertEq("Chart: No data; 2 gaps", gaps.getSummary());
