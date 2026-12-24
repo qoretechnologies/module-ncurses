@@ -168,6 +168,22 @@ widget rectangle. Resize preserves the source position at the top of the view.
 old widget cursor cannot cancel a newer cursor from another widget. Cursor
 visibility remains a session setting.
 
+## Unknown terminal types and ncurses memory reports
+
+When `newterm()` rejects an unknown terminal type, it returns a null pointer.
+The module closes its streams and raises `NCURSES-ERROR`. There is no
+`SCREEN` to pass to `delscreen()`. In affected ncurses builds with SP
+functions, the library loses a pre-screen allocation made by `new_prescr()`.
+
+The [upstream report and standalone C reproducer](https://lists.gnu.org/archive/html/bug-ncurses/2026-12/msg00001.html)
+cover ncurses 6.6-20251230 and 6.6-20261128. The size depends on the build.
+[Qore issue 5612](https://github.com/qoretechnologies/qore/issues/5612)
+records 1,648 bytes per rejected call on 6.6-20251230. On Linux x86-64
+with ncursesw 6.6-20251231, Valgrind reported 4,920 bytes for three
+rejected calls in standalone C and 1,640 bytes for the single rejected
+call in `test/ncurses.qtest`. The test checks that the error identifies
+the unknown terminal and leaves `TERM` unchanged.
+
 ## CI verification after merges
 
 For `develop` pipelines started by a push or by an upstream pipeline (GitLab
