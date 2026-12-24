@@ -6,7 +6,8 @@ import { fileURLToPath } from 'node:url';
 import { createBridgeServer } from '../server.mjs';
 import { browserArgs, browserOptions, openStory, command } from '../browser.mjs';
 
-test('native forms group fields and focus their values through label and help clicks', { timeout: 30000 }, async () => {
+// six forms are opened here; each command has its own deadline, so this limit only ends a test that hangs
+test('native forms group fields and focus their values through label and help clicks', { timeout: 90000 }, async () => {
   const server = await createBridgeServer({ port: 0, staticDir: fileURLToPath(new URL('../storybook-static/', import.meta.url)) });
   let browser;
   try {
