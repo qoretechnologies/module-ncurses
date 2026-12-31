@@ -6,13 +6,13 @@
 %requires QoreRepl
 %requires astparser >= 3.0
 %requires json
-%include "examples/gallery/Registry.qc"
-%include "examples/gallery/Catalog.qc"
-%include "examples/gallery/Variants.qc"
-%include "examples/gallery/CodeSupport.qc"
-%include "examples/gallery/Fixture.qc"
-%include "examples/gallery/Runner.qc"
-%include "examples/gallery/Gallery.qc"
+%include "gallery/Registry.qc"
+%include "gallery/Catalog.qc"
+%include "gallery/Variants.qc"
+%include "gallery/CodeSupport.qc"
+%include "gallery/Fixture.qc"
+%include "gallery/Runner.qc"
+%include "gallery/Gallery.qc"
 
 string id = "text-editor.boundaries";
 bool headless = False; bool catalog = False; bool monochrome = False; bool direct = False;

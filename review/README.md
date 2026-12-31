@@ -129,6 +129,10 @@ its own page and a 60-second deadline, so adding stories does not consume a
 shared time budget and a slow or stalled story is reported by its ID. The native QUnit suite runs every registered
 story, including background delivery and cancellation/stale-result scenarios.
 
+Ubuntu CI uses `npm run review -- --parallel` to capture up to two stories at a time in
+separate browser contexts. Each story runs its checkpoints in order. The manifest
+and report retain matrix order. Local runs use one page by default.
+
 The complete visual matrix runs every registered state/checkpoint in color and
 monochrome. Each widget's default also runs at tiny, standard and wide sizes.
 `artifacts/current/` contains PNGs and compressed JSON with the complete native

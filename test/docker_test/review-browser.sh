@@ -19,4 +19,4 @@ gosu qore:qore npm ci --no-audit --no-fund
 node node_modules/playwright/cli.js install --with-deps chromium
 gosu qore:qore npm run build
 gosu qore:qore npm test
-gosu qore:qore npm run review
+gosu qore:qore npm run review -- --parallel
