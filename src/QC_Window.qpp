@@ -381,8 +381,8 @@ nothing Window::drawTextClipped(int y, int x, string text, *hash style) [flags=N
         if (++count % 100 == 0 && qore_check_cancel(xsink, "clipping terminal text")) {
             return nothing();
         }
-        const QoreStringNode* cluster = i.getValue().get<const QoreStringNode>();
-        assert(cluster);
+        assert(i.getValue().getType() == NT_STRING);
+        QoreStringValueHelper cluster(i.getValue());
         int64 width = cluster->getCharWidth(xsink);
         if (*xsink) {
             return nothing();
@@ -390,7 +390,7 @@ nothing Window::drawTextClipped(int y, int x, string text, *hash style) [flags=N
         int64 end = col + width;
         if (end > 0 && width > 0) {
             if (col >= 0 && end <= cols) {
-                output.concat(cluster, xsink);
+                output.concat(*cluster, xsink);
                 if (*xsink) {
                     return nothing();
                 }
