@@ -390,15 +390,4 @@ class Window : public AbstractPrivateData, public QoreThreadLock {
       }
 };
 
-static inline int getChar(const AbstractQoreNode *p)
-{
-   {
-      const QoreStringNode *str = dynamic_cast<const QoreStringNode *>(p);
-      if (str)
-	 return str->strlen() ? str->getBuffer()[0] : 0; 
-   }
-
-   return p->getAsInt();
-}
-
 #endif // _QORE_NCURSES_WINDOW_H
