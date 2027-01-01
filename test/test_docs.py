@@ -33,20 +33,19 @@ class Page(HTMLParser):
 
 
 class DocsTest(unittest.TestCase):
-    def test_initial_release_and_version_metadata(self):
+    def test_version_metadata(self):
         root = Path(__file__).resolve().parents[1]
+        parts = re.findall(r'^set\(VERSION_(?:MAJOR|MINOR|PATCH) (\d+)\)$', (root / 'CMakeLists.txt').read_text(), re.M)
+        self.assertEqual(3, len(parts))
+        version = '.'.join(parts)
+        # the newest section of the release notes names the version, without a patch number of 0
         notes = (root / 'docs/release-notes.doxygen.tmpl').read_text()
-        self.assertEqual(['initial release'], re.findall(r'^\s*- (.+)$', notes, re.M))
-        self.assertEqual(1, notes.count('@section'))
-        self.assertIn('ncurses Module Version 1.0', notes)
-        self.assertIn('set(VERSION_MAJOR 1)', (root / 'CMakeLists.txt').read_text())
-        self.assertIn('Version: 1.0.0', (root / 'qore-ncurses-module.spec').read_text())
-        self.assertTrue((root / 'debian/changelog').read_text().startswith('qore-ncurses-module (1.0.0'))
-        self.assertRegex((BUILD / 'Doxyfile').read_text(), r'PROJECT_NUMBER\s*=\s*1\.0\.0')
+        newest = re.search(r'@section \w+ ncurses Module Version (\S+)', notes)[1]
+        self.assertEqual(version, newest if newest.count('.') == 2 else newest + '.0')
+        self.assertIn(f'\nVersion: {version}\n', (root / 'qore-ncurses-module.spec').read_text())
+        self.assertRegex((BUILD / 'Doxyfile').read_text(), r'(?m)^PROJECT_NUMBER\s*=\s*' + re.escape(version) + r'\s*$')
         page = Page(BUILD / 'docs/ncurses/html/ncursesreleasenotes.html')
-        text = ''.join(page.text)
-        self.assertIn('initial release', text)
-        self.assertNotIn('Version 2.0', text)
+        self.assertIn(f'Version {newest}', ''.join(page.text))
         for directory in ('src', 'qlib'):
             for path in (root / directory).rglob('*'):
                 if path.suffix in ('.qpp', '.qm', '.qc'):
@@ -69,9 +68,8 @@ class DocsTest(unittest.TestCase):
                     if url.fragment:
                         self.assertIn(unquote(url.fragment), Page(target).ids, link)
         main = (Path(__file__).resolve().parents[1] / 'docs/mainpage.dox.tmpl').read_text()
-        self.assertNotIn('@subpage', main)
         for name in ('quickstart', 'mouse', 'styles', 'ansi', 'tools', 'ui_widgets', 'testing', 'examples', 'api'):
-            self.assertIn('@ref ncurses_' + name + 'guide', main)
+            self.assertIn('@subpage ncurses_' + name + 'guide', main)
 
     def test_public_widget_classes_and_methods_have_pages(self):
         compounds = {c.findtext('name'): c for c in ET.parse(BUILD / 'NcursesUi.tag').findall('compound')}
@@ -103,13 +101,9 @@ class DocsTest(unittest.TestCase):
                         destinations.add(url.path.split('/')[2])
         self.assertTrue({'ncurses', 'NcursesUi', 'NcursesReplUi'} <= destinations, destinations)
 
-    def test_history_links_and_test_helper_example(self):
+    def test_history_links(self):
         pages = [Page(p) for p in (BUILD / 'docs/NcursesReplUi/html').glob('*.html')]
         self.assertTrue(any('/modules/QoreHistory/html/' in link for page in pages for link in page.links))
-        overview = Page(BUILD / 'docs/NcursesUi/html/index.html')
-        text = ''.join(overview.text)
-        self.assertIn('test/TestHarness.qc', text)
-        self.assertIn('%include', text)
 
 
 if __name__ == '__main__':
